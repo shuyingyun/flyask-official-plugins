@@ -6,7 +6,7 @@
       "name": "design",
       "version": "0.8.0",
       "description": "Design workflow for UI, web, app prototypes and HTML decks, delivered as workspace files.",
-      "category": "content",
+      "category": "design",
       "source": {
         "source": "github",
         "repo": "shuyingyun/flyask-official-plugins",
@@ -30,7 +30,7 @@
       "name": "documents",
       "version": "0.2.10",
       "description": "DOCX document production skills and a Word viewer panel, published as an official ZCode plugin.",
-      "category": "content",
+      "category": "office",
       "source": {
         "source": "github",
         "repo": "shuyingyun/flyask-official-plugins",
