@@ -48,7 +48,15 @@ Third-party plugins retain their original licenses — see `<plugin>/LICENSE*` i
 ## 平台侧配置
 
 ```
-PLUGIN_OFFICIAL_MARKETPLACE_URL=https://raw.githubusercontent.com/shuyingyun/flyask-official-plugins/main/marketplace.json
+# 推荐：jsDelivr 镜像（国内可直连；raw.githubusercontent.com 在国内常超时）
+PLUGIN_OFFICIAL_MARKETPLACE_URL=https://cdn.jsdelivr.net/gh/shuyingyun/flyask-official-plugins@main/marketplace.json
+
+# 海外/可直连 raw 的环境也可用：
+# PLUGIN_OFFICIAL_MARKETPLACE_URL=https://raw.githubusercontent.com/shuyingyun/flyask-official-plugins/main/marketplace.json
 ```
 
-平台商店页拉这份清单；安装时按条目里的 `path` 从本仓库取对应子目录的包。
+平台商店页拉这份清单；安装时按条目里的 `path` 从本仓库取对应子目录的包
+（安装器走 codeload.github.com 拉整仓 zip，该域名国内可直连）。
+
+> jsDelivr 对分支内容有缓存（约 12h）。紧急更新可用
+> https://purge.jsdelivr.net/gh/shuyingyun/flyask-official-plugins@main/marketplace.json 主动刷新。
